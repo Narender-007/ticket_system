@@ -63,5 +63,5 @@ def change_password( request:Request ,user_id: int,changepasword: ChangePassword
         db_user.refresh()
         return JSONResponse(content={"detail": "Password changed successfully"})
     else:
-        raise HTTPException(status_code=400, detail="Current password is incorrect")
+        raise HTTPException(status_code=400, detail="Current password is Incorrect")
     
