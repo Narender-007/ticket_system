@@ -1,0 +1,6 @@
+
+fastapi
+alembic
+starlette
+pymysql
+uvicorn
